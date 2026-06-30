@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PEAK | Ropa Urbana</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="encabezado-principal">
+    <nav class="barra-navegacion contenedor">
+      <a class="marca" href="#inicio">
+        <img src="assets/logo-peak.png" alt="Logo de PEAK">
+        <span>PEAK</span>
+      </a>
+
+      <button class="boton-menu" id="botonMenu" aria-label="Abrir menú">☰</button>
+
+      <div class="enlaces-navegacion" id="enlacesNavegacion">
+        <a href="#inicio">Inicio</a>
+        <a href="#productos">Productos</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+
+      <button class="boton-carrito" id="botonAbrirCarrito">
+        🛒 <span id="cantidadCarrito">0</span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="seccion-inicio" id="inicio">
+      <div class="contenedor grilla-inicio">
+        <div class="texto-inicio">
+          <p class="etiqueta">ROPA URBANA ONLINE</p>
+          <h1>Llegá a la cima de tu look junto a <span>PEAK</span></h1>
+          <p class="descripcion-inicio">
+            Remeras oversize, pantalones baggy, cargos, camperas y prendas con estilo streetwear.
+          </p>
+
+          <div class="acciones-inicio">
+            <a class="boton boton-principal" href="#productos">Ver productos</a>
+            <a class="boton boton-secundario" href="https://www.instagram.com/peak_ropaurbana" target="_blank">Instagram</a>
+            <a class="boton boton-whatsapp-inicio" href="https://wa.me/5492284476918" target="_blank">WhatsApp</a>
+          </div>
+
+          <div class="estadisticas">
+            <div>
+              <strong>+9</strong>
+              <small>publicaciones</small>
+            </div>
+            <div>
+              <strong>Envíos</strong>
+              <small>a coordinar</small>
+            </div>
+            <div>
+              <strong>Online</strong>
+              <small>venta por DM</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="tarjeta-inicio">
+          <img src="assets/feed-ig.png.jpeg" alt="Feed de Instagram de PEAK">
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion beneficios">
+      <div class="contenedor grilla-beneficios">
+        <article>
+          <h3>🔥 Streetwear actual</h3>
+          <p>Prendas oversize, baggy y urbanas.</p>
+        </article>
+        <article>
+          <h3>📦 Compra fácil</h3>
+          <p>Agregá al carrito y mandá el pedido por WhatsApp.</p>
+        </article>
+        <article>
+          <h3>💬 Atención rápida</h3>
+          <p>Consultá talles, colores y stock por mensaje.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="seccion" id="productos">
+      <div class="contenedor">
+        <div class="titulo-seccion">
+          <p class="etiqueta">CATÁLOGO</p>
+          <h2>Productos destacados</h2>
+        </div>
+
+        <div class="filtros-productos">
+          <button class="boton-filtro activo" data-categoria="todos">Todo</button>
+          <button class="boton-filtro" data-categoria="remeras">Remeras</button>
+          <button class="boton-filtro" data-categoria="pantalones">Pantalones</button>
+          <button class="boton-filtro" data-categoria="camperas">Camperas</button>
+          <button class="boton-filtro" data-categoria="chombas">Chombas</button>
+        </div>
+
+        <div class="grilla-productos" id="grillaProductos"></div>
+      </div>
+    </section>
+
+    <section class="seccion seccion-nosotros" id="nosotros">
+      <div class="contenedor grilla-nosotros">
+        <div>
+          <p class="etiqueta">SOBRE PEAK</p>
+          <h2>Una tienda urbana con estilo propio</h2>
+          <p>
+            PEAK nace para vender ropa urbana con prendas que combinan comodidad, diseño y presencia.
+            Ideal para outfits de todos los días, fotos, salidas y estilo callejero.
+          </p>
+          <ul>
+            <li>Prendas oversize y baggy.</li>
+            <li>Diseños con gráficos, estrellas y detalles street.</li>
+            <li>Venta por Instagram, TikTok y WhatsApp.</li>
+          </ul>
+        </div>
+
+        <img src="assets/perfil-ig.png.jpeg" alt="Perfil de Instagram de PEAK">
+      </div>
+    </section>
+
+    <section class="seccion seccion-contacto" id="contacto">
+      <div class="contenedor caja-contacto">
+        <h2>¿Querés comprar o consultar stock?</h2>
+        <p>Escribinos por Instagram o armá tu carrito y mandanos el pedido.</p>
+        <div class="acciones-contacto">
+          <a class="boton boton-principal" href="https://www.instagram.com/peak_ropaurbana" target="_blank">Ir a Instagram</a>
+          <a class="boton boton-secundario" href="https://www.tiktok.com/@peak.ropa.urbana" target="_blank">Ir a TikTok</a>
+          <a class="boton boton-whatsapp-contacto" href="https://wa.me/5492284476918" target="_blank">WhatsApp</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <aside class="panel-carrito" id="panelCarrito">
+    <div class="encabezado-carrito">
+      <h2>Tu carrito</h2>
+      <button id="botonCerrarCarrito" aria-label="Cerrar carrito">✕</button>
+    </div>
+
+    <div class="productos-carrito" id="productosCarrito"></div>
+
+    <div class="pie-carrito">
+      <div class="total-carrito">
+        <span>Total:</span>
+        <strong id="totalCarrito">$0</strong>
+      </div>
+      <button class="boton boton-principal boton-completo" id="botonFinalizarCompra">Pedir por WhatsApp</button>
+      <button class="boton-vaciar-carrito" id="botonVaciarCarrito">Vaciar carrito</button>
+    </div>
+  </aside>
+
+  <div class="fondo-oscuro" id="fondoOscuro"></div>
+<footer class="pie-pagina">
+    <div class="contenedor grilla-pie-pagina">
+      <div>
+        <h3>PEAK</h3>
+        <p>Venta de ropa urbana online.</p>
+      </div>
+      <div>
+        <h4>Redes</h4>
+        <a href="https://www.instagram.com/peak_ropaurbana" target="_blank">Instagram</a>
+        <a href="https://www.tiktok.com/@peak.ropa.urbana" target="_blank">TikTok</a>
+        <a href="https://wa.me/5492284476918" target="_blank">WhatsApp</a>
+      </div>
+      <div>
+        <h4>Secciones</h4>
+        <a href="#productos">Productos</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
